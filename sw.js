@@ -1,4 +1,4 @@
-const CACHE_NAME='study-journey-v80';
+const CACHE_NAME='study-journey-v81';
 const CORE=['./','./index.html','./manifest.webmanifest'];
 
 self.addEventListener('install',event=>{
